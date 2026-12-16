@@ -1,0 +1,5 @@
+*
+!.gitignore
+!.gitattributes
+!public/
+!public/index.html
